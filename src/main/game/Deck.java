@@ -1,7 +1,10 @@
-package game;
+package main.game;
 
 public class Deck{
-    public static void Deck(){
+    private 
+    public Deck(){
         System.out.println("deck");
     }
+
+
 }
