@@ -9,5 +9,12 @@ public class Main {
         for (String card: cards){
             System.out.println(card);
         }
+        deck.shuffle();
     }
+}
+
+class Run{
+    public void run(){
+        
+    }    
 }
