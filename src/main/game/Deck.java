@@ -3,7 +3,7 @@ package main.game;
 import main.random.*;
 
 public class Deck {
-    private String[] cards = new String[52];
+    private final String[] cards = new String[52];
     
 
     public Deck() {
@@ -34,5 +34,11 @@ public class Deck {
             cards[i] = cards[randomIndex];
             cards[randomIndex] = temp;
         } 
+    }
+    public String draw(){
+        String card = cards[0];
+        System.arraycopy(cards, 1, cards, 0, cards.length-1);
+        cards[cards.length-1] = card;
+        return card;
     }
 }

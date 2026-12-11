@@ -48,4 +48,11 @@ public class Player {
         this.hand[1] = card2;
     }
 
+    public void output(String board){
+        System.out.println(board);
+        System.out.println("Current Bet: " + this.bet + " | Money: " + this.money);
+        System.out.println();
+        System.out.println("        ["+this.hand[0] + "] [" + this.hand[1] + "]");
+    }
+
 }
