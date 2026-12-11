@@ -1,6 +1,6 @@
 package main.bot.network;
 
-import random.RandomUtil;
+import main.random.RandomUtil;
 
 class Neuron {
     public double bias = RandomUtil.uniform();
@@ -47,7 +47,7 @@ public class NuralNetwork{
     Neuron[] outputs;
     Neuron[][] neurons;
     
-    public void setVars(boolean loadVals, double[][] biases, double[][][] weights, int input, int output, int... numPerHiddenLayer){
+    public NuralNetwork(boolean loadVals, double[][] biases, double[][][] weights, int input, int output, int... numPerHiddenLayer){
         this.data = new int[2 + numPerHiddenLayer.length];
         this.data[0] = input;
         this.data[1] = output;

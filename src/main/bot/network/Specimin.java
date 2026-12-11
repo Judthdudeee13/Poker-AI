@@ -1,7 +1,6 @@
 package main.bot.network;
 
 import main.random.RandomUtil;
-import java.util.Arrays;
 
 public class Specimin extends Parent{
     Parent parent1;
@@ -88,8 +87,7 @@ public class Specimin extends Parent{
         for (int x = 0; x < this.data.length-2; x++){
             numPerHiddenLayer[x] = this.data[x+2];
         }
-        network = new NuralNetwork();
-        network.setVars(true, childBiases, childWeights, this.data[0], this.data[1], numPerHiddenLayer);
+        network = new NuralNetwork(true, childBiases, childWeights, this.data[0], this.data[1], numPerHiddenLayer);
     }
 
     public void run(Parent parent1, Parent parent2){

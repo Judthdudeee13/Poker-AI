@@ -11,7 +11,7 @@ public class Enviroment{
     int childPerParent;
     Parent[] temParents;
 
-    public void SetUp(boolean setUpVars, int numParents, int numKids, double[][][][] weights, double[][][] biases, int generation, int numInputs, int numOutputs, int... numPerHiddenLayer){
+    public Enviroment(boolean setUpVars, int numParents, int numKids, double[][][][] weights, double[][][] biases, int generation, int numInputs, int numOutputs, int... numPerHiddenLayer){
         int[] data = new int[2+numPerHiddenLayer.length];
         data[0] = numInputs;
         data[1] = numOutputs;
@@ -22,8 +22,8 @@ public class Enviroment{
         if (setUpVars){
             for (int x = 0; x < numParents; x++){
             this.parents[x] = new Parent();
-            this.parents[x].setUp(setUpVars, weights[x], biases[x], data);
-           }
+            this.parents[x].setUp(setUpVars, weights[x], biases[x], data);    
+            }
         }
         else{
             for (int x = 0; x < numParents; x++){
